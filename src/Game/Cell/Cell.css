@@ -1,0 +1,12 @@
+.cell{
+    font-size: 62px;
+    color: rgba(255, 255, 255, 0.92);
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.78);
+}
+.cell:hover{
+    background-color: #343434
+}
